@@ -2,7 +2,7 @@
 
 ## Project description
 
-A tools to track working time on a daily basis. Basically start and stop the timer on work activities. 
+A tools to track working time on a daily basis. Basically start and stop the timer on work activities. ![Logo](https://github.com/itsMeBender/AtWork/blob/master/images/favicon.png)
 
 ## Some details
 
