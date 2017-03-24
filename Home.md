@@ -1,8 +1,6 @@
 # Welcome to the AtWork wiki!
 
-.[Logo](https://github.com/itsMeBender/AtWork/blob/master/images/favicon.png)
-
-## Project description
+## Project description[Logo](https://github.com/itsMeBender/AtWork/blob/master/images/favicon.png)  
 
 A tools to track working time on a daily basis. Basically start and stop the timer on work activities. !
 
