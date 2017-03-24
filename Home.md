@@ -1,5 +1,6 @@
-[Logo](https://github.com/itsMeBender/AtWork/blob/master/images/favicon.png)
 # Welcome to the AtWork wiki!
+
+[Logo](https://github.com/itsMeBender/AtWork/blob/master/images/favicon.png)
 
 ## Project description
 
